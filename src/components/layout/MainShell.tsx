@@ -87,8 +87,8 @@ export function MainShell({ children }: MainShellProps) {
         >
           <div className="px-5 pt-5 pb-4 border-b border-border flex items-center">
             <Image
-              src="/logowhite-juri-capital.png"
-              alt="ProSolutti"
+              src="/logowhite-legalshift.png"
+              alt="LegalShift"
               width={140}
               height={38}
               priority
@@ -211,8 +211,8 @@ export function MainShell({ children }: MainShellProps) {
               >
                 <div className="px-5 pt-5 pb-4 border-b border-border flex items-center justify-between">
                   <Image
-                    src="/logowhite-juri-capital.png"
-                    alt="ProSolutti"
+                    src="/logowhite-legalshift.png"
+                    alt="LegalShift"
                     width={140}
                     height={38}
                   />

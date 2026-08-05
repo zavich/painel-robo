@@ -138,7 +138,7 @@ export default function AnalysisPage() {
   ];
 
   const downloadDocx = async () => {
-    const response = await fetch("/logo-juri-capital.png");
+    const response = await fetch("/logo-legalshift.png");
     const logoBlob = await response.blob();
     const logo = await logoBlob.arrayBuffer();
 
@@ -428,8 +428,8 @@ export default function AnalysisPage() {
             {/* HEADER */}
             <div className="mb-4">
               <img
-                src="/logo-juri-capital.png"
-                alt="Juri Capital"
+                src="/logo-legalshift.png"
+                alt="LegalShift"
                 className="h-[38px] object-contain"
               />
             </div>

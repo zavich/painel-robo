@@ -6,7 +6,8 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { AlertCircle, Eye, EyeOff, Gavel, Lock, Mail, Scale, Shield } from "lucide-react";
+import { AlertCircle, Eye, EyeOff, Gavel, Lock, Mail, Shield } from "lucide-react";
+import Image from "next/image";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -64,12 +65,15 @@ const LoginForm = () => {
       {/* HEADER */}
       <div className="text-center mb-8">
         <div className="flex justify-center mb-4">
-          <div className="w-16 h-16 rounded-2xl flex items-center justify-center bg-secondary shadow-md">
-            <Scale className="h-8 w-8 text-secondary-foreground" />
-          </div>
+          <Image
+            src="/logo-legalshift.png"
+            alt="LegalShift"
+            width={160}
+            height={44}
+            priority
+            className="object-contain"
+          />
         </div>
-
-        <h1 className="text-2xl font-bold text-foreground">Juri Capital</h1>
 
         <p className="text-sm text-muted-foreground">Acesse sua conta</p>
 

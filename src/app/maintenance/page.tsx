@@ -24,8 +24,8 @@ export default function MaintenancePage() {
         {/* Logo */}
         <div className="flex justify-center mb-8">
           <img
-            src="/logo-juri-capital.png"
-            alt="Juri Capital Logo"
+            src="/logo-legalshift.png"
+            alt="LegalShift Logo"
             className="w-28 h-28 object-contain"
           />
         </div>

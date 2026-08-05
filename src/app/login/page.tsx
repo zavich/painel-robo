@@ -2,7 +2,8 @@
 
 import { useRouter } from "next/navigation";
 import dynamic from "next/dynamic";
-import { Gavel, Lock, LucideIcon, Scale, Shield } from "lucide-react";
+import Image from "next/image";
+import { Gavel, LucideIcon, Shield } from "lucide-react";
 import { useEffect } from "react";
 import { useAuth } from "@/app/hooks/user/auth/useAuth";
 import { isDevLoginEnabled } from "./dev-login";
@@ -68,17 +69,16 @@ export default function LoginPage() {
         {/* LEFT */}
         <div className="hidden lg:flex flex-col justify-center space-y-10">
           {/* BRAND */}
-          <div className="flex items-center gap-4">
-            <div className="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center shadow-lg shadow-secondary/30">
-              <Scale className="text-secondary-foreground w-8 h-8" />
-            </div>
-
-            <div>
-              <h1 className="text-4xl font-bold tracking-tight">
-                Juri Capital
-              </h1>
-              <p className="text-white/70">Análises de processos jurídicos</p>
-            </div>
+          <div className="flex flex-col gap-4">
+            <Image
+              src="/logowhite-legalshift.png"
+              alt="LegalShift"
+              width={200}
+              height={54}
+              priority
+              className="object-contain"
+            />
+            <p className="text-white/70">Análises de processos jurídicos</p>
           </div>
 
           {/* HEADLINE */}
@@ -117,14 +117,15 @@ export default function LoginPage() {
             <div className="w-full max-w-md mx-auto bg-white/90 backdrop-blur-xl border border-white/20 rounded-2xl shadow-xl p-8">
               <div className="text-center mb-8">
                 <div className="flex justify-center mb-4">
-                  <div className="w-16 h-16 rounded-2xl flex items-center justify-center bg-secondary shadow-md">
-                    <Lock className="h-8 w-8 text-secondary-foreground" />
-                  </div>
+                  <Image
+                    src="/logo-legalshift.png"
+                    alt="LegalShift"
+                    width={160}
+                    height={44}
+                    priority
+                    className="object-contain"
+                  />
                 </div>
-
-                <h1 className="text-2xl font-bold text-foreground">
-                  Juri Capital
-                </h1>
 
                 <p className="text-sm text-muted-foreground">Acesso restrito</p>
               </div>

@@ -62,7 +62,7 @@ export const FiltersBar = memo(function FiltersBar({
       <Card className="border-0 shadow-lg bg-gradient-to-br from-white to-gray-50/50">
         <CardContent className="p-6">
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center shadow-sm">
+            <div className="w-10 h-10 bg-gradient-to-br from-secondary to-accent rounded-xl flex items-center justify-center shadow-sm">
               <Filter className="h-5 w-5 text-white" />
             </div>
             <div className="flex-1">
@@ -87,7 +87,7 @@ export const FiltersBar = memo(function FiltersBar({
       <CardContent className="p-4">
         {/* Header */}
         <div className="flex items-center gap-3 mb-3">
-          <div className="w-8 h-8 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-lg flex items-center justify-center shadow-sm">
+          <div className="w-8 h-8 bg-gradient-to-br from-secondary to-accent rounded-lg flex items-center justify-center shadow-sm">
             <Filter className="h-4 w-4 text-white" />
           </div>
           <div className="flex-1">
