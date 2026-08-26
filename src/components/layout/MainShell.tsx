@@ -6,6 +6,7 @@ import { UserRolesEnum } from "@/app/interfaces/user";
 import { NotificationsBell } from "@/components/notifications/NotificationsBell";
 import { Button } from "@/components/ui/button";
 import {
+  Activity,
   FileEdit,
   LayoutDashboard,
   LogOut,
@@ -43,6 +44,12 @@ const NAV_ITEMS: NavItem[] = [
     label: "Formulários",
     href: "/dashboard/forms",
     icon: FileEdit,
+  },
+  {
+    label: "Monitoramento",
+    href: "/monitoramento",
+    icon: Activity,
+    adminOnly: true,
   },
   // {
   //   label: "Motivos de Recusa",
