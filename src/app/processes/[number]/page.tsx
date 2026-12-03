@@ -192,14 +192,17 @@ export default function ProcessDetailsEditPage() {
           onFillForm={() => {
             window.open("/forms/fill", "_blank");
           }}
-          onSync={async () => {
-            if (!lawsuitCnjNumber) {
-              toast.error("Número do processo não encontrado.");
-              return;
-            }
-
-            setSyncModalOpen(true);
-          }}
+          // Sincronizar desativado por enquanto: o disparo ainda vai direto ao
+          // scraping-robo-api e grava só no Athena, fora da fila on-demand e do
+          // DynamoDB. Sem onSync, o ProcessHeader não renderiza o botão.
+          // onSync={async () => {
+          //   if (!lawsuitCnjNumber) {
+          //     toast.error("Número do processo não encontrado.");
+          //     return;
+          //   }
+          //
+          //   setSyncModalOpen(true);
+          // }}
         />
         <main className="flex-1 max-w-[1920px] w-full mx-auto px-3 sm:px-4 lg:px-6 xl:px-8 py-3 sm:py-4 overflow-y-auto flex flex-col min-h-0">
           <div className="grid grid-cols-1 gap-3 sm:gap-4 transition-all duration-300 min-w-0 lg:grid-cols-6 flex-1 items-start">
